@@ -10,6 +10,11 @@ assets/maps.css                dark academia skin for the die map pages
 assets/favicon.svg             tab icon
 speedpuzzling/index.html       hobby hub: one card per guide
 speedpuzzling/ravensburger-500-grid-pattern/index.html   the die map
+reading/index.html             the bookshelf page
+reading/books.js               YOUR BOOKS: titles, ratings and notes (the only file to edit)
+reading/shelf.js               puts the books on the shelves (no need to edit)
+reading/spines/                your own spine photos, e.g. the-night-circus.jpg (optional)
+assets/bookshelf.css           the bookcase and book card look
 404.html, robots.txt, sitemap.xml
 ```
 
@@ -33,6 +38,22 @@ Keep URLs short, lowercase, hyphenated and descriptive: they are part of what pe
 Upload the *contents* of this folder (not the folder itself) to the repository root, then turn on
 Settings > Pages > Deploy from branch > main / root. Links inside the site are relative, so it works
 both at username.github.io and at username.github.io/repo-name/.
+
+## The bookshelf (reading/)
+Open `reading/books.js` in any text editor. Each line is one book:
+`{title: "...", author: "...", rating: 4.5, note: "...", tags: ["classics"], finished: "2025-03-20", isbn: "..."},`
+- **Rating:** 0 to 5 (halves and quarters are fine), or `null` for no stars.
+- **Note:** your words, shown when someone opens the book. `""` for none. Hide spoilers with `[spoiler]...[/spoiler]`,
+  start a new paragraph with `\n`, and write `\"` for a quote mark.
+- **Add a book:** copy a line, paste it at the top of the list, change it. Keep the comma at the end.
+- **Fresh StoryGraph import:** on StoryGraph go to your profile picture > Manage Account > Export StoryGraph Library.
+  It emails or downloads a CSV. Don't put that file in this folder (it would be published); hand it to Claude to
+  merge into `books.js` without losing the notes and ratings you wrote here.
+Covers load from Open Library by ISBN; books without an ISBN simply show no cover.
+
+**Spine photos:** drop a photo of a real spine into `reading/spines/`, named after the title in lower case with
+hyphens and `.jpg`, e.g. `the-night-circus.jpg`. It replaces the painted spine; books without a photo keep the
+painted one. `reading/spines/README.txt` lists the exact file name for every book.
 
 ## Home page secrets
 Turn the moon 8 times, click the moth, type "hex", click "weird" 3 times, shake the empty jar 3 times.

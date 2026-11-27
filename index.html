@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sandra's Rabbit Holes: weird hobbies, explained</title>
-<meta name="description" content="Sandra's personal site: the odd hobbies she falls into, starting with speedpuzzling and the hidden grid patterns of Ravensburger jigsaw puzzles.">
+<meta name="description" content="Sandra's personal site: the odd hobbies she falls into, from speedpuzzling and the hidden grid patterns of Ravensburger jigsaw puzzles to a bookshelf of everything she has read.">
 <link rel="canonical" href="https://example.com/">
 <meta name="theme-color" content="#17110c">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -27,7 +27,7 @@
 
 <header class="bar">
  <a class="name" href="./">Sandra's <em>Rabbit Holes</em></a>
- <nav aria-label="Hobbies"><a href="speedpuzzling/">Speedpuzzling</a></nav>
+ <nav aria-label="Hobbies"><a href="speedpuzzling/">Speedpuzzling</a> <a href="reading/">Reading</a></nav>
  <button class="moon" id="moon" type="button" aria-label="Tonight's moon. Click to turn it.">
   <svg viewBox="-50 -50 100 100" aria-hidden="true"><circle class="moon-dark" r="40"/><path class="moon-lit" id="moonLit"/><circle class="moon-ring" r="46"/></svg>
  </button>
@@ -56,9 +56,16 @@
     <p>Competitive jigsaw puzzling, and the tricks that come from knowing how the pieces are cut. Start with the Ravensburger 500-piece grid pattern.</p>
     <span class="go">Open the jar →</span>
    </a>
+   <a class="card" href="reading/">
+    <svg class="sigil" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 16c9-4 17-3 24 3 7-6 15-7 24-3v32c-9-4-17-3-24 3-7-6-15-7-24-3zM32 19v32"/></svg>
+    <span class="tag">II · Reading</span>
+    <h3>The bookshelf</h3>
+    <p>Every book I have finished, shelved by year, with star ratings and honest notes. Pull a spine off the shelf to see what I thought.</p>
+    <span class="go">Browse the shelves →</span>
+   </a>
    <div class="card soon" tabindex="0" role="button" id="emptyJar" aria-label="An empty jar">
     <svg class="sigil" viewBox="0 0 64 64" aria-hidden="true"><path d="M22 10h20M24 10v8c-8 3-12 10-12 18 0 10 8 18 20 18s20-8 20-18c0-8-4-15-12-18v-8"/></svg>
-    <span class="tag">II · Not yet labelled</span>
+    <span class="tag">III · Not yet labelled</span>
     <h3>Whatever I fall into next</h3>
     <p>An empty jar, waiting. New rabbit holes get added here as I find them.</p>
    </div>
@@ -70,7 +77,7 @@
 <footer class="foot">
  <span>© 2026 Sandra</span>
  <button class="asterism" id="drawerBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open the hidden drawer">⁂</button>
- <a href="speedpuzzling/">Speedpuzzling</a>
+ <span><a href="speedpuzzling/">Speedpuzzling</a> · <a href="reading/">Reading</a></span>
 </footer>
 
 <aside class="drawer" id="drawer" hidden>
