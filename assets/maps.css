@@ -1,0 +1,53 @@
+/* Dark academia skin for the die map pages. Loaded after each map page's own styles,
+   so it only swaps colours and fonts; the map code is untouched. Same palette as site.css. */
+:root:root:root{
+ --bg:#17110c;--panel:#2a1e15;--fg:#e9dcc0;--mute:#b8a27e;--line:#4a3726;--cut:#1e140c;--accent:#c9a25c;--on:#17110c;
+ --t0:#3f6f95;--t1:#a9bfcf;--t2:#efe3c8;--to:#9cae7c;--t3:#e2bb7c;--t4:#c0562f;--hit:#e0457b;--ink:#1e140c;
+ --disp:"EB Garamond",Garamond,Georgia,serif;--body:"EB Garamond",Garamond,Georgia,serif;
+ --goth:"UnifrakturMaguntia","Old English Text MT",serif;--caps:"IM Fell English SC","EB Garamond",serif;
+ --parch:#e9dcc0;--sepia:#c9b48e;--dim:#8a7760;--ox:#b4483f;
+ color-scheme:dark
+}
+html{background:var(--bg)}
+body{font-size:17.5px;line-height:1.6;background:radial-gradient(90vw 70vh at 12% -5%,#3a2818 0%,transparent 60%),radial-gradient(80vw 60vh at 100% 110%,#24180f 0%,transparent 65%),var(--bg) fixed}
+::selection{background:var(--accent);color:var(--bg)}
+a{color:var(--accent)}
+h1{font:400 clamp(36px,5.4vw,60px)/1.06 var(--goth);color:var(--parch);text-shadow:0 2px 0 rgba(0,0,0,.5)}
+h2{font:400 21px var(--caps);letter-spacing:.1em;color:var(--accent)}
+h3{font:600 18px var(--body);color:var(--parch)}
+.lede{color:var(--sepia)}
+b{font-weight:600;color:var(--parch)}
+li::marker{color:var(--accent)}
+
+/* Site bar and footer */
+.site-bar{background:transparent;border-bottom:3px double rgba(201,162,92,.35)}
+.site-name{font:400 28px/1 var(--goth);color:var(--parch)}
+.site-name em{font-style:normal;color:var(--accent)}
+.site-bar nav{font:17px var(--caps);letter-spacing:.06em}.site-bar nav a{color:var(--sepia)}
+.crumbs{font:16px var(--caps);letter-spacing:.05em;color:var(--dim)}.crumbs a{color:var(--sepia)}
+.site-foot{border-top:3px double rgba(201,162,92,.25);font:16px var(--caps);letter-spacing:.05em;color:var(--dim)}
+.site-foot a{color:var(--sepia)}
+
+/* Controls */
+button,select{font:500 16px var(--body);background:var(--panel);border-color:var(--line);color:var(--fg);border-radius:3px}
+button:hover{border-color:var(--accent)}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.box{background:linear-gradient(160deg,#30221a,#241911);border-color:rgba(201,162,92,.3);border-radius:4px}
+.box h3{font:400 24px var(--goth);color:var(--accent)}
+.box p,.small{color:var(--mute)}
+.out{color:var(--parch)}
+.legend{color:var(--mute)}.sw{border-color:#000}
+th{font:400 16px var(--caps);letter-spacing:.05em;color:var(--accent)}
+th,td{border-bottom-color:rgba(201,162,92,.22)}
+table{font-variant-numeric:oldstyle-nums tabular-nums}
+
+/* Map labels */
+#map text,.ver text,#plan text{font-family:var(--body);font-weight:600}
+#map text.m,.ver text.m{fill:var(--ink);stroke:var(--t2)}
+
+/* Planning board: parchment pieces, adjacent-tab pieces in a warm grey so they show */
+#planbox{--t0:#3f6f95;--t1:#a9bfcf;--to:#9cae7c;--t2:#9a8a70;--t3:#e2bb7c;--t4:#c0562f;--ink:#1e140c}
+#plan polygon{fill:#efe3c8;stroke:#bfa983}
+#plan polygon.on{stroke:#1e140c}
+#plan .fr{stroke:var(--accent)}
+#plan text.m{stroke:#efe3c8}

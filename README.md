@@ -5,7 +5,8 @@ Plain static site: HTML files and one CSS file. No build step, works on any stat
 ```
 index.html                     home page: intro + one card per hobby (dark, witchy)
 assets/home.css, home.js       home page look, moon, moth and the five secrets
-assets/site.css                shared look for the inner pages
+assets/site.css                shared dark academia style for every inner page
+assets/maps.css                dark academia skin for the die map pages
 assets/favicon.svg             tab icon
 speedpuzzling/index.html       hobby hub: one card per guide
 speedpuzzling/ravensburger-500-grid-pattern/index.html   the die map
@@ -36,3 +37,17 @@ both at username.github.io and at username.github.io/repo-name/.
 ## Home page secrets
 Turn the moon 8 times, click the moth, type "hex", click "weird" 3 times, shake the empty jar 3 times.
 The ⁂ in the footer opens a drawer that counts them. Found secrets are remembered in the visitor's browser.
+
+## Style guide (use this for every new page)
+The whole site is **dark academia**: a late-night college library.
+- **Colours:** walnut ink `#17110c` background, parchment `#e9dcc0` text, sepia `#c9b48e` for quieter text,
+  brass `#c9a25c` for links, headings and rules, oxblood `#b4483f` for one accent per page, moss `#8c9a68` rarely.
+- **Fonts:** UnifrakturMaguntia (blackletter) for page titles, the site name and card titles only;
+  IM Fell English SC for section headings, labels, nav and footer; EB Garamond for all reading text.
+- **Details:** double brass rules under the site bar and above the footer, a red blackletter drop cap on the
+  first paragraph (`class="lede"`), a ❦ ornament between big sections, hobby and guide cards as parchment
+  catalogue cards.
+- **New inner page:** copy `speedpuzzling/index.html`, keep its `<head>` font link and `site.css`, then write the
+  content. Everything above comes from `site.css` automatically.
+- **New die map page:** build it from an existing map page; it already loads `maps.css`.
+- Keep it plain HTML, CSS and a little JavaScript, with relative links, so it runs on GitHub Pages.
