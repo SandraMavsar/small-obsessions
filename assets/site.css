@@ -1,0 +1,36 @@
+/* Shared look for every page. Colours and fonts match the puzzle die map. */
+:root{--bg:#eef2f6;--panel:#fff;--fg:#14212e;--mute:#566676;--line:#c9d3dd;--accent:#1d4f91;--on:#fff;
+--disp:"Space Grotesk",system-ui,sans-serif;--body:Inter,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#101820;--panel:#182430;--fg:#e6edf4;--mute:#9fb0c0;--line:#334454;--accent:#7fb2f2;--on:#0c1620;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--body)}
+a{color:var(--accent)}
+h1,h2,h3{font-family:var(--disp);line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,5vw,44px)}h2{font-size:22px}h3{font-size:18px}
+p{margin:0;max-width:66ch}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+
+/* Site bar: same on every page, including topic pages */
+.site-bar{border-bottom:1px solid var(--line);background:var(--panel)}
+.site-bar .wrap{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;padding-block:12px}
+.site-name{font:700 18px var(--disp);color:var(--fg);text-decoration:none}
+.site-bar nav{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14.5px}
+.site-bar nav a{color:var(--mute);text-decoration:none}.site-bar nav a:hover,.site-bar nav a[aria-current]{color:var(--fg)}
+
+.crumbs{font-size:14px;color:var(--mute);margin:22px 0 6px}.crumbs a{color:var(--mute)}
+.hero{padding:48px 0 32px;display:grid;gap:14px}
+.lede{font-size:18px;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);border-left:3px solid var(--accent);padding-left:12px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin:20px 0 48px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;display:grid;gap:8px;align-content:start;text-decoration:none;color:inherit}
+a.card:hover{border-color:var(--accent)}
+.card .tag{font:500 12.5px var(--body);text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.card p{font-size:15px;color:var(--mute)}
+.card.soon{border-style:dashed;background:transparent}
+
+section{margin:8px 0 36px;display:grid;gap:10px}
+ul{margin:0;padding-left:20px;max-width:66ch}li{margin:4px 0}
+
+.site-foot{border-top:1px solid var(--line);margin-top:56px;padding:22px 0 40px;font-size:14px;color:var(--mute)}
+.site-foot .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sandra's Rabbit Holes: weird hobbies, explained</title>
+<meta name="description" content="Sandra's personal site: the odd hobbies she falls into, starting with speedpuzzling and the hidden grid patterns of Ravensburger jigsaw puzzles.">
+<link rel="canonical" href="https://example.com/">
+<meta name="theme-color" content="#0d0c12">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sandra's Rabbit Holes">
+<meta property="og:description" content="The odd hobbies Sandra falls into, written up properly.">
+<meta property="og:url" content="https://example.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/home.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Sandra's Rabbit Holes","url":"https://example.com/",
+ "author":{"@type":"Person","name":"Sandra"}}
+</script>
+</head>
+<body>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<div class="candle" aria-hidden="true"></div>
+
+<header class="bar">
+ <a class="name" href="./">Sandra's <em>Rabbit Holes</em></a>
+ <nav aria-label="Hobbies"><a href="speedpuzzling/">Speedpuzzling</a></nav>
+ <button class="moon" id="moon" type="button" aria-label="Tonight's moon. Click to turn it.">
+  <svg viewBox="-50 -50 100 100" aria-hidden="true"><circle class="moon-dark" r="40"/><path class="moon-lit" id="moonLit"/><circle class="moon-ring" r="46"/></svg>
+ </button>
+</header>
+
+<main>
+ <section class="hero">
+  <p class="eyebrow" id="phaseName">&nbsp;</p>
+  <h1 id="title"><span class="hi">Hi, I'm Sandra.</span> I collect <span class="weird" id="weird">weird</span> hobbies.</h1>
+  <!-- INTRO: replace these two paragraphs with your own words -->
+  <p class="lede">Every so often something small catches my attention and I go all the way down the rabbit hole. This site is where I write up what I find, so the next person searching for it does not have to start from zero.</p>
+  <p class="sub">Each hobby gets its own corner. Some are practical guides, some are just things I could not stop measuring.</p>
+  <p class="whisper" style="--wx:62%;--wy:6%">you're getting warmer</p>
+  <p class="whisper" style="--wx:70%;--wy:92%">try typing h, e, x</p>
+ </section>
+
+ <section class="shelf" aria-labelledby="hobbiesTitle">
+  <h2 id="hobbiesTitle">The shelf</h2>
+  <!-- HOBBIES: add one card per hobby. Copy a card, change the link, sigil, tag, title and text. -->
+  <div class="cards">
+   <a class="card" href="speedpuzzling/">
+    <svg class="sigil" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 14h12a6 6 0 1 1 12 0h12v12a6 6 0 1 0 0 12v12H38a6 6 0 1 0-12 0H14V38a6 6 0 1 1 0-12z"/></svg>
+    <span class="tag">I · Speedpuzzling</span>
+    <h3>Jigsaws against the clock</h3>
+    <p>Competitive jigsaw puzzling, and the tricks that come from knowing how the pieces are cut. Start with the Ravensburger 500-piece grid pattern.</p>
+    <span class="go">Open the jar →</span>
+   </a>
+   <div class="card soon" tabindex="0" role="button" id="emptyJar" aria-label="An empty jar">
+    <svg class="sigil" viewBox="0 0 64 64" aria-hidden="true"><path d="M22 10h20M24 10v8c-8 3-12 10-12 18 0 10 8 18 20 18s20-8 20-18c0-8-4-15-12-18v-8"/></svg>
+    <span class="tag">II · Not yet labelled</span>
+    <h3>Whatever I fall into next</h3>
+    <p>An empty jar, waiting. New rabbit holes get added here as I find them.</p>
+   </div>
+  </div>
+  <p class="whisper" style="--wx:2%;--wy:97%">the moon likes to be turned</p>
+ </section>
+</main>
+
+<footer class="foot">
+ <span>© 2026 Sandra</span>
+ <button class="asterism" id="drawerBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open the hidden drawer">⁂</button>
+ <a href="speedpuzzling/">Speedpuzzling</a>
+</footer>
+
+<aside class="drawer" id="drawer" hidden>
+ <h2>A hidden drawer</h2>
+ <p>You found <b id="found">0</b> of <b id="total">5</b> secrets on this page.</p>
+ <ul id="secretList"></ul>
+ <button type="button" id="closeDrawer">Close the drawer</button>
+</aside>
+
+<button class="moth" id="moth" type="button" aria-label="A moth">
+ <svg viewBox="0 0 40 28" aria-hidden="true"><g class="wings"><path d="M20 14C14 2 3 1 2 7s6 10 18 7z"/><path d="M20 14C26 2 37 1 38 7s-6 10-18 7z"/><path d="M20 15c-6 2-12 6-10 10s8-2 10-10z"/><path d="M20 15c6 2 12 6 10 10s-8-2-10-10z"/></g><rect x="19" y="8" width="2" height="14" rx="1"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/home.js"></script>
+</body>
+</html>
